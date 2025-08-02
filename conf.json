@@ -1,0 +1,10 @@
+{
+	"maxplayers" : 100,
+	"name" : "You server name", 
+	"gamemode" : "none", 
+	"stream-distance" : 300.0,
+	"announce" : false,
+	"csharp" : "disabled",
+	"allow-cef-debugging": true,
+	"port": 22005
+}

@@ -1,0 +1,1 @@
+mp.console.logInfo(`[CLIENTE] Script de cliente cargado.`);

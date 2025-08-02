@@ -1,0 +1,8 @@
+/node_modules
+/dotnet
+/bin
+*.exe
+linux_x64.tar.gz
+BugTrap-x64.dll
+node_modules
+client_packages/.listcache

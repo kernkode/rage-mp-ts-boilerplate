@@ -1,0 +1,21 @@
+// src/client/tsconfig.json
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "esnext", // <-- Cambiado a esnext para imports/exports modernos
+    // "outFile": "../../client_packages/index.js", <-- ELIMINADO
+    "moduleResolution": "node", // <-- Buena práctica añadir esto
+    "lib": ["es2020", "dom"],
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["@ragempcommunity/types-client"],
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "skipLibCheck": true,
+    "baseUrl": "./",
+    "paths": {
+      "@shared/*": ["../shared/*"]
+    }
+  },
+  "include": ["./**/*.ts", "../shared/**/*.ts"]
+}
